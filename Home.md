@@ -1,4 +1,4 @@
-Welcome to the qr-code-scanning-kiosk wiki!
+# Welcome to the QR Code Scanning Kiosk wiki!
 
 **[Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)**
 
