@@ -1,5 +1,7 @@
 # QR Code Scanning Kiosk wiki
 
+![QR Code Scanning Kiosk - Project Poster](https://ana.bizkiwi.nz/ghp/qr-code-scanning-kiosk-poster.png)
+
 **[Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides with Videos)
 
 **[Project Presentation](https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)** (~10MB PDF)
