@@ -1,6 +1,6 @@
 Welcome to the qr-code-scanning-kiosk wiki!
 
-[Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)
+**[Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)**
 
 [Project Presentation](https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)
 
