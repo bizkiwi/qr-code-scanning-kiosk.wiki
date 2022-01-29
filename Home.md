@@ -4,7 +4,7 @@ This project entails development of a Cloud-connected QR Code Scanning Kiosk sui
 
 An Arduino MKR WiFi 1010 microcontroller is paired with a SparkFun QR Code Reader module scans barcodes and QR codes and uploads the scanned data to AWS IoT Core.
 
-![QR Code Scanning Kiosk - Project Poster](https://ana.bizkiwi.nz/ghp/qr-code-scanning-kiosk-poster.png)
+![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/made-order-advisor/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
 **[Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides with Videos)
 
