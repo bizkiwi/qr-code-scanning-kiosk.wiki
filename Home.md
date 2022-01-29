@@ -1,4 +1,6 @@
-# QR Code Scanning Kiosk wiki
+# QR Code Scanning Kiosk Wiki
+
+## Introduction
 
 This project entails development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. 
 
