@@ -69,7 +69,7 @@ Further stretch goals include:
 
 This project was originally completed by **Stephen Julian** as the capstone project of his **Bachelor of Engineering Technology (Electrical)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
-**While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:**
+**While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides, 25 pages, 1 video)
 
