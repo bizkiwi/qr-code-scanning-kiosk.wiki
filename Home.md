@@ -32,7 +32,7 @@ An Arduino MKR WiFi 1010 microcontroller is paired with a SparkFun QR Code Reade
 
 ### Prototype V4: Add BearSSL, MQTT, AWS IoT Core
 
-![QR Code Scanning Kiosk Prototype V4 - MQTT messaging with AWS IoT Core server](qr-code-scanning-kiosk-prototype-v4-mqtt-messaging-with-aws-iot-core.jpg)
+![QR Code Scanning Kiosk Prototype V4 - MQTT messaging with AWS IoT Core server](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v4-mqtt-messaging-with-aws-iot-core.jpg)
 
 
 ### Prototype V5: Future Goals
