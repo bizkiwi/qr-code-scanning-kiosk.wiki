@@ -9,7 +9,7 @@ This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk
 
 ### Detailed Documentation
 
-While this wiki summarises the project the complete original project documentation is available in Adobe PDF format under [QR Code Scanning Kiosk - Wiki References](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#references).
+While this wiki summarises the project the complete original project documentation is available in Adobe PDF format at the end of this page under [References](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#references).
 
 
 ## Development Process
