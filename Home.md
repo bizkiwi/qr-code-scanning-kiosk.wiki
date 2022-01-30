@@ -75,6 +75,6 @@ While this wiki summarises the project, the complete original project documentat
 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Presentation](https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)** (~10MB PDF, 25 pages)
 
-**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Engineering Development Project Final Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)** (~110MB PDF, 118 pages)
+**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Final Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)** (~110MB PDF, 118 pages)
 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Poster](https://drive.google.com/file/d/1coaZhHOyXM-LLmKtfWGDdVtgHp3PQIUT/view?usp=sharing)** (~8MB PDF, 1 page)
