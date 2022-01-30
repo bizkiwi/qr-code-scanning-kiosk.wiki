@@ -9,11 +9,6 @@ This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk
 This project was originally completed by Stephen Julian in November 2021 as the capstone project of his Bachelor of Engineering Technology (Electrical) degree. This GitHub repository delivers on the intention to publish the project work under the **MIT Licence**.
 
 
-### Detailed Documentation
-
-While this wiki summarises the project the complete original project documentation is available in Adobe PDF format at the end of this page under **[References](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#references)**.
-
-
 ## Development Process
 
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
