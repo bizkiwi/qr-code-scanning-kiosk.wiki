@@ -67,10 +67,14 @@ Further stretch goals include:
 
 ## References
 
-**[Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides, 25 pages and 1 video)
+This project was originally completed by Stephen Julian as the capstone project of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
-**[Project Presentation](https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)** (~10MB PDF, 25 pages)
+While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
 
-**[Project Poster](https://drive.google.com/file/d/1coaZhHOyXM-LLmKtfWGDdVtgHp3PQIUT/view?usp=sharing)** (~8MB PDF, 1 page)
+**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides, 25 pages, 1 video)
 
-**[Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)** (~110MB PDF, 118 pages)
+**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Presentation](https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)** (~10MB PDF, 25 pages)
+
+**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Engineering Development Project Final Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)** (~110MB PDF, 118 pages)
+
+**Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Poster](https://drive.google.com/file/d/1coaZhHOyXM-LLmKtfWGDdVtgHp3PQIUT/view?usp=sharing)** (~8MB PDF, 1 page)
