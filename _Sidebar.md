@@ -2,6 +2,8 @@
 
 ## [Introduction](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#introduction)
 
+## [Methodology](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#methodology)
+
 ## [Prototype V1: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
 
 ## [Prototype V2: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#builds-module)
