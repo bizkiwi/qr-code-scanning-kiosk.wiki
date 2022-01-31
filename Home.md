@@ -2,14 +2,10 @@
 
 ## Introduction
 
-### Overview
-
 This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An **Arduino MKR WiFi 1010** microcontroller was paired with a **SparkFun QR Code Reader** module scans barcodes and QR codes and uploads the scanned data to **AWS IoT Core**. 
 
-This project was originally completed by Stephen Julian in November 2021 as the capstone project of his Bachelor of Engineering Technology (Electrical) degree. This GitHub repository delivers on the intention to publish the project work under the **MIT Licence**.
 
-
-## Development Process
+## Methodology
 
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
@@ -62,9 +58,10 @@ Further stretch goals include:
 
 ## References
 
-This project was originally completed by **Stephen Julian** as the capstone project of his **Bachelor of Engineering Technology (Electrical)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
+This project was originally completed by **Stephen Julian** in November 2021 as the capstone project of his **Bachelor of Engineering Technology (Electrical)** degree. This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
-**While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
+
+**While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Slideshow](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides, 25 pages, 1 video)
 
