@@ -140,3 +140,10 @@ This project was originally completed by **Stephen Julian** in November 2021 as 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Final Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing)** (~110MB PDF, 118 pages)
 
 **Julian, Stephen (Nov 2021). [QR Code Scanning Kiosk - MG7101 Project Poster](https://drive.google.com/file/d/1coaZhHOyXM-LLmKtfWGDdVtgHp3PQIUT/view?usp=sharing)** (~8MB PDF, 1 page)
+
+
+## Appendices
+
+### Appendix A: Source Code
+
+#### [Firmware: CodeScan](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/arduino-files/CodeScan_v4.ino)
