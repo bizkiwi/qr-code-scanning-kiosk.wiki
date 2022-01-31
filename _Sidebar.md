@@ -24,4 +24,4 @@
 
 ## [Getting Started](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#getting-started)
 
-## [References](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#references)
+## [References](#references)
