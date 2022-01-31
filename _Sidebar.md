@@ -39,3 +39,5 @@
 ## [List of Figures  ](#list-of-figures) ##
 
 ## [References  ](#references) ##
+
+## [Appendices  ](#appendices) ##
