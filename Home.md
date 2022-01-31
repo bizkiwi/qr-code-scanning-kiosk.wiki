@@ -10,29 +10,29 @@ This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
 
-### Prototype V1: Breadboard Circuit
+## Prototype V1: Breadboard Circuit
 
 ![QR Code Scanning Kiosk Prototype V1 - Breadboard Circuit Schematic](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v1-breadboard-circuit-schematic.jpg)
 
 ![QR Code Scanning Kiosk Prototype V1 - Breadboard Circuit Arrangement](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v1-breadboard-circuit-arrangement.jpg)
 
 
-### Prototype V2: Add Adapter PCB (V1), LCD PCB
+## Prototype V2: Add Adapter PCB (V1), LCD PCB
 
 
-### Prototype V3: Upgrade MCU, PCB, Add Lipo Battery, RTC, NTP
+## Prototype V3: Upgrade MCU, PCB, Add Lipo Battery, RTC, NTP
 
 ![QR Code Scanning Kiosk Prototype V3 - Custom Adapter PCB (V2)](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v3-custom-adapter-pcb-v2.jpg)
 
 ![QR Code Scanning Kiosk Prototype V3 - Custom Adapter PCB (V2)](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v3-assembly.jpg)
 
 
-### Prototype V4: Add BearSSL, MQTT, AWS IoT Core
+## Prototype V4: Add BearSSL, MQTT, AWS IoT Core
 
 ![QR Code Scanning Kiosk Prototype V4 - MQTT messaging with AWS IoT Core server](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-prototype-v4-mqtt-messaging-with-aws-iot-core.jpg)
 
 
-### Prototype V5: Future Goals
+## Prototype V5: Future Goals
 
 While Prototype V5 has not been fully implemented, some planning and preparation has already taken place.
 
