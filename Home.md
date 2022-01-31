@@ -58,18 +58,15 @@ Further stretch goals include:
 
 ## Cloud Services
 
-
 ## Integrations
 
-
-## Features Wish List / TODO
-
+## Features Wish List
 
 ## Change Log
 
+## Parts List
 
 ## Getting Started
-
 
 ## References
 
