@@ -12,7 +12,7 @@
 
 ## [Prototype V4: Add AWS](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v4-add-bearssl-mqtt-aws-iot-core)
 
-## [Prototype V5: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
+## [Prototype V5: Future](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v5-future-goals)
 
 ## [Cloud Services](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#cloud-services)
 
