@@ -119,6 +119,9 @@ The purpose of this project was to build prototype versions of an electronic dev
 The focus of this project has been on developing device hardware and firmware while leaving the development of software applications outside of the project scope. The exceptions to this were the configuration of Cloud server infrastructure and security features to enable the device to exchange message traffic with an AWS IoT Core secure server. This successfully completes the work in developing multiple proof-of-concept prototype devices that demonstrate the potential of investing in building solutions with these kinds of technologies.
 
 
+## Resources
+
+
 ## List of Figures
 **All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
 
