@@ -8,7 +8,7 @@
 
 ## [Prototype V2: Adapter PCB](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v2-add-adapter-pcb-v1-lcd-pcb)
 
-## [Prototype V3: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
+## [Prototype V3: New MCU](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v3-upgrade-mcu-pcb-add-lipo-battery-rtc-ntp)
 
 ## [Prototype V4: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
 
