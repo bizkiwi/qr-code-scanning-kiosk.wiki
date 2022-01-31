@@ -5,14 +5,19 @@
 This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An **Arduino MKR WiFi 1010** microcontroller was paired with a **SparkFun QR Code Reader** module scans barcodes and QR codes and uploads the scanned data to **AWS IoT Core**. 
 
 
+## Motivation
+
+
 ## Requirements
 
 
 ## Research
+Devices that scan barcodes, QR codes and/or NFC tags have been found during research activities. Some devices enable the user to use their smartphone to scan barcodes, QR codes or NFC tags. Mobile apps are available that add this functionality to the smartphone in a user-centric and vendor controlled way.
+
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
 ## Methodology
-
+Rapid prototyping and incremental development with an Agile approach.
 
 ## Prototype V1: Breadboard Circuit
 
@@ -100,7 +105,7 @@ AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a 
 N/A
 
 
-## Parts List
+## Bill of Materials (BOM)
 
 
 ## Getting Started
