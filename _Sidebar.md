@@ -2,6 +2,8 @@
 
 ## [Introduction  ](#introduction) ##
 
+## [Methodology  ](#methodology) ##
+
 ## [Prototype V1: Breadboard](#prototype-v1-breadboard-circuit)
 
 ## [Prototype V2: Adapter PCB](#prototype-v2-add-adapter-pcb-v1-lcd-pcb)
