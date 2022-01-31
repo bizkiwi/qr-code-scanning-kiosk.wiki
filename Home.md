@@ -62,7 +62,7 @@ Further stretch goals include:
 
 ## Features Wish List
 
-## Change Log
+## Changes Log
 
 ## Parts List
 
