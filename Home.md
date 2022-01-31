@@ -59,21 +59,64 @@ Further stretch goals include:
 10. Add to PCB a DHT-12 Thermistor (Temperature and Humidity Sensor) for the purpose of proactively monitoring the internal environment of the enclosure.
 11. Add to PCB a 9-pin female header for interfacing an NFC read/write module.
 
+
 ## Cloud Services
+
+**“AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices.”** - AWS
+
+**To implement RTC, NTP & MQTT messaging between the MCU and AWS IoT:**
+1. Generate a Certificate Signing Request (CSR) on MCU using a configuration script.
+2. Upload the CSR to AWS IoT Core to generate a certificate.
+3. Save the certificate to disk and insert into the MCU configuration firmware.
+4. Save the AWS certificate to disk and insert into the MCU configuration firmware.
+5. For encryption certificates to work the device needs to keep accurate time and date. Code the firmware sketch to synchronise the DS3231 RTC with a reliable and accurate NTP server at boot time and again periodically to minimise drift effects and maintain high accuracy. The server chosen for this project was a Google public NTP server.
+6. The ArduinoBearSSL library is required to be configured in the device firmware.
+7. In AWS IoT Core a “Thing” representing the device is required to be configured and with the appropriate certificate and configured access policy attached.
+
+AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a database table was created in AWS DynamoDB and designed to accept the name/value data pairs uploaded by the device to AWS IoT Core. AWS IoT Core does not store messages historically and so DynamoDB takes on the role of enabling highly robust persistent message storage in the AWS Cloud.
+
 
 ## Integrations
 
+**Connectivity with Cloud Services including:**
+1. Microsoft Azure
+2. Google Cloud
+3. AWS Cloud
+4. Arduino Cloud
+
+
 ## Features Wish List
 
+**Potential options for improvement:**
+1. Upgrade Touchscreen
+2. Add NFC Tag Scanning Module
+3. Improve Battery Heat Dissipation
+4. Additional Connectivity Options
+5. Single Board PCB
+6. Suitable Enclosure
+
+
 ## Changes Log
+N/A
+
 
 ## Parts List
 
+
 ## Getting Started
+
+**Before starting, read the original [Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing) to access more complete documentation than this Wiki otherwise provides.**
+
 
 ## Testing
 
+Functional testing of messaging between the device and AWS IoT Core was mostly successful. However, it was discovered that when two successive message events occur very close together occasionally the latter message would arrive at the server before the earlier message. This advocates a resolution by time stamping messages at the device rather than after they are received at the server so as to enable correct time sorted ordering of messages when they are to be inserted into a database table.
+
+
 ## Conclusion
+The purpose of this project was to build prototype versions of an electronic device designed for use by vendors in the restaurants, cafés and hospitality industry to connect customers’ loyalty cards and/or mobile apps with the digital infrastructure of the vendor. Use cases may extend to include many types of retail stores.
+
+The focus of this project has been on developing device hardware and firmware while leaving the development of software applications outside of the project scope. The exceptions to this were the configuration of Cloud server infrastructure and security features to enable the device to exchange message traffic with an AWS IoT Core secure server. This successfully completes the work in developing multiple proof-of-concept prototype devices that demonstrate the potential of investing in building solutions with these kinds of technologies.
 
 
 ## List of Figures
