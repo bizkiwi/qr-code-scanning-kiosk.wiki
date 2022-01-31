@@ -2,6 +2,8 @@
 
 ## [Introduction  ](#introduction) ##
 
+## [Requirements  ](#requirements) ##
+
 ## [Methodology  ](#methodology) ##
 
 ## [Prototype V1: Breadboard](#prototype-v1-breadboard-circuit)
