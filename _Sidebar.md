@@ -4,6 +4,8 @@
 
 ## [Requirements  ](#requirements) ##
 
+## [Research  ](#research) ##
+
 ## [Methodology  ](#methodology) ##
 
 ## [Prototype V1: Breadboard](#prototype-v1-breadboard-circuit)
