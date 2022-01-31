@@ -10,7 +10,7 @@
 
 ## [Prototype V3: New MCU](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v3-upgrade-mcu-pcb-add-lipo-battery-rtc-ntp)
 
-## [Prototype V4: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
+## [Prototype V4: Add AWS](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#prototype-v4-add-bearssl-mqtt-aws-iot-core)
 
 ## [Prototype V5: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#timers-module)
 
