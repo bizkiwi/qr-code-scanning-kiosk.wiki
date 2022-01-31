@@ -5,6 +5,9 @@
 This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An **Arduino MKR WiFi 1010** microcontroller was paired with a **SparkFun QR Code Reader** module scans barcodes and QR codes and uploads the scanned data to **AWS IoT Core**. 
 
 
+## Requirements
+
+
 ## Methodology
 
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
@@ -55,7 +58,6 @@ Further stretch goals include:
 10. Add to PCB a DHT-12 Thermistor (Temperature and Humidity Sensor) for the purpose of proactively monitoring the internal environment of the enclosure.
 11. Add to PCB a 9-pin female header for interfacing an NFC read/write module.
 
-
 ## Cloud Services
 
 ## Integrations
@@ -67,6 +69,10 @@ Further stretch goals include:
 ## Parts List
 
 ## Getting Started
+
+## Testing
+
+## Conclusion
 
 ## References
 
