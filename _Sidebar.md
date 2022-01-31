@@ -1,3 +1,27 @@
+## [QR Code Scanning Kiosk](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#qr-code-scanning-kiosk-wiki) ##
+
+## [Introduction ](#introduction) ##
+
+## [Timers Module ](#timers-module) ##
+
+## [Builds Module ](#builds-module) ##
+
+## [Cloud Services ](#cloud-services) ##
+
+## [Integrations ](#integrations) ##
+
+## [Features Wish List ](#features-wish-list) ##
+
+## [Change Log ](#change-log) ##
+
+## [Parts List ](parts-list) ##
+
+## [Getting Started ](https://github.com/bizkiwi/mkappy-timers-and-guides/wiki#getting-started) ##
+
+## [References ](#references) ##
+
+
+
 ## [QR Code Scanning Kiosk](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#qr-code-scanning-kiosk-wiki)
 
 ## [Introduction](https://github.com/bizkiwi/qr-code-scanning-kiosk/wiki#introduction)
