@@ -75,6 +75,11 @@ Further stretch goals include:
 
 ## Conclusion
 
+
+## List of Figures
+**All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
+
+
 ## References
 
 This project was originally completed by **Stephen Julian** in November 2021 as the capstone project of his **Bachelor of Engineering Technology (Electrical)** degree. This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
