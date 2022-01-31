@@ -13,9 +13,6 @@ This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk
 
 ## Methodology
 
-|[[https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png]]|
-|Test|
-
 
 ## Prototype V1: Breadboard Circuit
 
