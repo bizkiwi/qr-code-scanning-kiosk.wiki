@@ -15,10 +15,12 @@ The purpose of this project was to build prototype versions of an electronic dev
 
 ## Research
 Devices that scan barcodes, QR codes and/or NFC tags have been found during research activities. Some devices enable the user to use their smartphone to scan barcodes, QR codes or NFC tags. Mobile apps are available that add this functionality to the smartphone in a user-centric and vendor controlled way.
+
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
 ## Methodology
 Rapid prototyping and incremental development with an Agile approach.
+
 ![QR Code Scanning Kiosk - Series of Rapid Progressive Prototypes](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/series-of-rapid-progressive-prototypes.jpg)
 
 ## Prototype V1: Breadboard Circuit
