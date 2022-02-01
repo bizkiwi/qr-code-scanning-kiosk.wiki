@@ -28,7 +28,7 @@
 
 ## [Changes Log  ](#changes-log) ##
 
-## [Parts List  ](#parts-list) ##
+## [Shopping List  ](#shopping-list) ##
 
 ## [Getting Started  ](#getting-started) ##
 
