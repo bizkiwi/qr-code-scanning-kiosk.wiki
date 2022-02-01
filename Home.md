@@ -67,7 +67,7 @@ Further stretch goals include:
 
 ## Cloud Services
 
-**“AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices.”** - AWS
+**"AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices."** - AWS
 
 **To implement RTC, NTP & MQTT messaging between the MCU and AWS IoT:**
 1. Generate a Certificate Signing Request (CSR) on MCU using a configuration script.
@@ -105,7 +105,7 @@ AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a 
 N/A
 
 
-## Bill of Materials (BOM)
+## Shopping List
 
 
 ## Getting Started
@@ -149,6 +149,6 @@ This project was originally completed by **Stephen Julian** in November 2021 as 
 
 ## Appendices
 
-### Appendix A: Source Code
+### Appendix A: Arduino Files
 
 #### [Firmware: CodeScan](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/arduino-files/CodeScan_v4.ino)
