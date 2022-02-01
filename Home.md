@@ -150,7 +150,7 @@ The focus of this project has been on developing device hardware and firmware wh
 **This GitHub repository delivers on the intention to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
-**Julian, Stephen (Nov 2021). [_QR Code Scanning Kiosk - MG7101 Project Slideshow_](https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing)** (Google Slides, 25 pages, 1 video)
+**Julian, Stephen (Nov 2021). _QR Code Scanning Kiosk - MG7101 Project Slideshow_ Retrieved from** **https://docs.google.com/presentation/d/1b2JS_FT17qWiwewieh1ROzXfevHRd0rcRF4f-Gl6Y3c/edit?usp=sharing (Google Slides, 25 pages, 1 video)**
 
 **Julian, Stephen (Nov 2021). _QR Code Scanning Kiosk - MG7101 Project Presentation_ (https://drive.google.com/file/d/18R_KudQJ2VZLzkD0padAc117hmE8kT0R/view?usp=sharing)** (~10MB PDF, 25 pages)
 
