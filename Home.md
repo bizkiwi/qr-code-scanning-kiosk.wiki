@@ -10,6 +10,7 @@ Use cases and applications of the proposed QR Code Scanning Kiosk and potential 
 * Identity verification and access control
 * Retail payment and promotion services
 
+
 ## Requirements
 The purpose of this project was to build prototype versions of an electronic device designed for use by vendors in restaurants, cafés and the wider hospitality industry to connect customers' loyalty cards and/or mobile apps with the digital infrastructure of the vendor. Use cases may extend to include many types of retail stores in general.
 
@@ -129,14 +130,14 @@ The focus of this project has been on developing device hardware and firmware wh
 
 
 ## Resources
-### SparkFun(n.d.). _SparkFun 2D Barcode Scanner Breakout - SEN-18088._ Retrieved from ###
-### https://www.sparkfun.com/products/18088 ###
+#### SparkFun(n.d.). _SparkFun 2D Barcode Scanner Breakout - SEN-18088._ Retrieved from ####
+#### https://www.sparkfun.com/products/18088 ####
 
-### SparkFun(n.d.). _2D Barcode Scanner Breakout Hookup Guide._ Retrieved from ###
- ### https://learn.sparkfun.com/tutorials/2d-barcode-scanner-breakout-hookup-guide/all ###
+#### SparkFun(n.d.). _2D Barcode Scanner Breakout Hookup Guide._ Retrieved from ####
+ #### https://learn.sparkfun.com/tutorials/2d-barcode-scanner-breakout-hookup-guide/all ####
 
-**SparkFun(2021). _2D Barcode Scanner Breakout._ Retrieved from**
- **https://github.com/sparkfun/2D_Barcode_Scanner_Breakout**
+#### SparkFun(2021). _2D Barcode Scanner Breakout._ Retrieved from ####
+ #### https://github.com/sparkfun/2D_Barcode_Scanner_Breakout ####
 
 
 ## List of Figures
