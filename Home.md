@@ -154,5 +154,13 @@ This project was originally completed by **Stephen Julian** in November 2021 as 
 ## Appendices
 
 ### Appendix A: Arduino Files
+#### [Firmware: CodeScan.ino](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/arduino-files)
 
-#### [Firmware: CodeScan](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/arduino-files/CodeScan_v4.ino)
+### Appendix B: BOM Files
+#### [BOM: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/bom-files)
+
+### Appendix C: Gerber Files
+#### [Gerber: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/gerber-files)
+
+### Appendix D: Schematic Files
+#### [Schematic: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/schematic-files)
