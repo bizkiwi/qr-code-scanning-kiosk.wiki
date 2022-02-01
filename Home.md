@@ -95,7 +95,7 @@ AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a 
 4. Arduino Cloud
 
 
-## Changes Log
+## Changes List
 N/A
 
 
@@ -118,7 +118,7 @@ N/A
 **Before starting, read the original [Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing) to access more complete documentation than this Wiki otherwise provides.**
 
 
-## Testing
+## Testing List
 
 Functional testing of messaging between the device and AWS IoT Core was mostly successful. However, it was discovered that when two successive message events occur very close together occasionally the latter message would arrive at the server before the earlier message. This advocates a resolution by time stamping messages at the device rather than after they are received at the server so as to enable correct time sorted ordering of messages when they are to be inserted into a database table.
 
