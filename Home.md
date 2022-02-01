@@ -95,7 +95,11 @@ AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a 
 4. Arduino Cloud
 
 
-## Features Wish List
+## Changes Log
+N/A
+
+
+## Wishing List
 
 **Potential options for improvement:**
 1. Upgrade Touchscreen
@@ -104,10 +108,6 @@ AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a 
 4. Additional Connectivity Options
 5. Single Board PCB
 6. Suitable Enclosure
-
-
-## Changes Log
-N/A
 
 
 ## Shopping List
@@ -162,13 +162,13 @@ The focus of this project has been on developing device hardware and firmware wh
 ## Appendices
 
 ### Appendix A: Arduino Files
-#### [Firmware: CodeScan.ino](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/arduino-files)
+#### [Arduino Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/arduino-files)
 
 ### Appendix B: BOM Files
-#### [BOM: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/bom-files)
+#### [BOM Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/bom-files)
 
 ### Appendix C: Gerber Files
-#### [Gerber: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/gerber-files)
+#### [Gerber Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/gerber-files)
 
 ### Appendix D: Schematic Files
-#### [Schematic: ](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/schematic-files)
+#### [Schematic Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/schematic-files)
