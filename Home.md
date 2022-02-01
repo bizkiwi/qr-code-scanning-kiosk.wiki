@@ -172,3 +172,6 @@ The focus of this project has been on developing device hardware and firmware wh
 
 ### Appendix D: Schematic Files
 **_Schematic Files._ Retrieved from https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/schematic-files**
+
+### Appendix E: Pick and Place Files
+**_Pick and Place Files._ Retrieved from https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/pickandplace-files**
