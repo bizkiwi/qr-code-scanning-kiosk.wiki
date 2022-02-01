@@ -135,8 +135,8 @@ https://www.sparkfun.com/products/18088**
 **SparkFun(n.d.). _2D Barcode Scanner Breakout Hookup Guide._ Retrieved from
 https://learn.sparkfun.com/tutorials/2d-barcode-scanner-breakout-hookup-guide/all**
 
-**SparkFun(2021). _2D Barcode Scanner Breakout._ Retrieved from**
-https://github.com/sparkfun/2D_Barcode_Scanner_Breakout
+**SparkFun(2021). _2D Barcode Scanner Breakout._ Retrieved from
+https://github.com/sparkfun/2D_Barcode_Scanner_Breakout**
 
 
 ## List of Figures
