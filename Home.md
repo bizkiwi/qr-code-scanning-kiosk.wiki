@@ -1,19 +1,21 @@
 # QR Code Scanning Kiosk Wiki
 
 ## Introduction
-
 This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An **Arduino MKR WiFi 1010** microcontroller was paired with a **SparkFun QR Code Reader** module scans barcodes and QR codes and uploads the scanned data to **AWS IoT Core**. 
 
 
 ## Motivation
-
+Use cases and applications of the proposed QR Code Scanning Kiosk and potential variants include:
+* Customer loyalty programmes
+* Identity verification and access control
+* Retail payment and promotion services
 
 ## Requirements
-
+The purpose of this project was to build prototype versions of an electronic device designed for use by vendors in restaurants, cafés and the wider hospitality industry to connect customers' loyalty cards and/or mobile apps with the digital infrastructure of the vendor. Use cases may extend to include many types of retail stores in general.
+![QR Code Scanning Kiosk - Series of Rapid Progressive Prototypes](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/series-of-rapid-progressive-prototypes.jpg)
 
 ## Research
 Devices that scan barcodes, QR codes and/or NFC tags have been found during research activities. Some devices enable the user to use their smartphone to scan barcodes, QR codes or NFC tags. Mobile apps are available that add this functionality to the smartphone in a user-centric and vendor controlled way.
-
 ![QR Code Scanning Kiosk - Project Poster](https://github.com/bizkiwi/qr-code-scanning-kiosk/blob/main/docs/qr-code-scanning-kiosk-poster.png)
 
 ## Methodology
