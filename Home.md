@@ -168,7 +168,7 @@ The focus of this project has been on developing device hardware and firmware wh
 #### [BOM Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/bom-files)
 
 ### Appendix C: Gerber Files
-#### [Gerber Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/gerber-files)
+**[_Gerber Files._] Retrieved from (https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/gerber-files)**
 
 ### Appendix D: Schematic Files
 #### [Schematic Files](https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/schematic-files)
