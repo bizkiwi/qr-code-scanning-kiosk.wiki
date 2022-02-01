@@ -162,10 +162,10 @@ The focus of this project has been on developing device hardware and firmware wh
 ## Appendices
 
 ### Appendix A: Arduino Files
-**[_Arduino Files._] Retrieved from https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/arduino-files**
+**(_Arduino Files._) Retrieved from https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/arduino-files**
 
 ### Appendix B: BOM Files
-**[_BOM Files._] Retrieved from (https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/bom-files)**
+**_BOM Files._ Retrieved from https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/bom-files**
 
 ### Appendix C: Gerber Files
 **[_Gerber Files._] Retrieved from (https://github.com/bizkiwi/qr-code-scanning-kiosk/tree/main/gerber-files)**
