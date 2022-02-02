@@ -22,15 +22,15 @@
 
 ## [Cloud Services  ](#cloud-services) ##
 
-## [Integrations  ](#integrations) ##
+## [Integrations List  ](#integrations-list) ##
 
-## [Wishing List  ](#wishing-list) ##
+## [Wish List  ](#wish-list) ##
 
 ## [Changes List  ](#changes-list) ##
 
 ## [Shopping List  ](#shopping-list) ##
 
-## [Getting Started  ](#getting-started) ##
+## [Starting List  ](#starting-list) ##
 
 ## [Testing List  ](#testing-list) ##
 
@@ -38,7 +38,7 @@
 
 ## [Resources  ](#resources) ##
 
-## [List of Figures  ](#list-of-figures) ##
+## [Figures  ](#figures) ##
 
 ## [References  ](#references) ##
 
