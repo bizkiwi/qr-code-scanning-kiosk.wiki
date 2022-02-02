@@ -70,7 +70,7 @@ Further stretch goals include:
 11. Add to PCB a 9-pin female header for interfacing an NFC read/write module.
 
 
-## Cloud Services
+## Cloud Services List
 
 **"_AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices._" - AWS**
 
@@ -85,7 +85,7 @@ Further stretch goals include:
 8. AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a database table was created in AWS DynamoDB and designed to accept the name/value data pairs uploaded by the device to AWS IoT Core. AWS IoT Core does not store messages historically and so DynamoDB takes on the role of enabling highly robust persistent message storage in the AWS Cloud.
 
 
-## Integrations
+## Integrations List
 
 **Connectivity with Cloud Services including:
 1. Microsoft Azure
@@ -98,21 +98,21 @@ Further stretch goals include:
 N/A
 
 
-## Wishing List
+## Wish List
 
-**Potential options for improvement:**
+**Potential options for improvement:
 1. Upgrade Touchscreen
 2. Add NFC Tag Scanning Module
 3. Improve Battery Heat Dissipation
 4. Additional Connectivity Options
 5. Single Board PCB
-6. Suitable Enclosure
+6. Suitable Enclosure**
 
 
 ## Shopping List
 
 
-## Getting Started
+## Starting List
 
 **Before starting, read the original [Project Report](https://drive.google.com/file/d/1LXWWvIkojty1Dy9dK4q3Vp2sACOMbnBT/view?usp=sharing) to access more complete documentation than this Wiki otherwise provides.**
 
@@ -139,7 +139,7 @@ The focus of this project has been on developing device hardware and firmware wh
 **https://github.com/sparkfun/2D_Barcode_Scanner_Breakout**
 
 
-## Figures List
+## Figures
 **All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
 
 
