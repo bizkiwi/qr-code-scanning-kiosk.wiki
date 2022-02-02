@@ -1,7 +1,7 @@
 # QR Code Scanning Kiosk Wiki
 
 ## Introduction
-This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An **Arduino MKR WiFi 1010** microcontroller was paired with a **SparkFun QR Code Reader** module scans barcodes and QR codes and uploads the scanned data to **AWS IoT Core**. 
+**This wiki summarises the development of a Cloud-connected QR Code Scanning Kiosk suitable for use in Retail Customer Loyalty Programmes and other applications. An Arduino MKR WiFi 1010 microcontroller was paired with a SparkFun QR Code Reader module scans barcodes and QR codes and uploads the scanned data to AWS IoT Core.**
 
 
 ## Motivation
@@ -72,7 +72,7 @@ Further stretch goals include:
 
 ## Cloud Services
 
-**"AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices."** - AWS
+**"_AWS IoT is a managed cloud platform that lets connected devices - cars, light bulbs, sensor grids, and more - easily and securely interact with cloud applications and other devices._" - AWS**
 
 **To implement RTC, NTP & MQTT messaging between the MCU and AWS IoT:**
 1. Generate a Certificate Signing Request (CSR) on MCU using a configuration script.
@@ -82,17 +82,16 @@ Further stretch goals include:
 5. For encryption certificates to work the device needs to keep accurate time and date. Code the firmware sketch to synchronise the DS3231 RTC with a reliable and accurate NTP server at boot time and again periodically to minimise drift effects and maintain high accuracy. The server chosen for this project was a Google public NTP server.
 6. The ArduinoBearSSL library is required to be configured in the device firmware.
 7. In AWS IoT Core a “Thing” representing the device is required to be configured and with the appropriate certificate and configured access policy attached.
-
-AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a database table was created in AWS DynamoDB and designed to accept the name/value data pairs uploaded by the device to AWS IoT Core. AWS IoT Core does not store messages historically and so DynamoDB takes on the role of enabling highly robust persistent message storage in the AWS Cloud.
+8. AWS DynamoDB is a highly scalable and robust NoSQL database. For Prototype V4 a database table was created in AWS DynamoDB and designed to accept the name/value data pairs uploaded by the device to AWS IoT Core. AWS IoT Core does not store messages historically and so DynamoDB takes on the role of enabling highly robust persistent message storage in the AWS Cloud.
 
 
 ## Integrations
 
-**Connectivity with Cloud Services including:**
+**Connectivity with Cloud Services including:
 1. Microsoft Azure
 2. Google Cloud
 3. AWS Cloud
-4. Arduino Cloud
+4. Arduino Cloud**
 
 
 ## Changes List
@@ -140,7 +139,7 @@ The focus of this project has been on developing device hardware and firmware wh
 **https://github.com/sparkfun/2D_Barcode_Scanner_Breakout**
 
 
-## List of Figures
+## Figures List
 **All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
 
 
